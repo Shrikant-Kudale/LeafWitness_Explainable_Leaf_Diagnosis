@@ -1,0 +1,632 @@
+[
+ {
+  "id": "N001",
+  "class": "Apple___Apple_scab",
+  "kind": "symptoms",
+  "title": "Apple apple scab: symptoms",
+  "text": "Olive-green to black velvety spots on leaves and fruit; infected leaves may curl, yellow and drop early. It is caused by the fungus Venturia inaequalis and favoured by cool wet spring weather."
+ },
+ {
+  "id": "N002",
+  "class": "Apple___Apple_scab",
+  "kind": "management",
+  "title": "Apple apple scab: management",
+  "text": "Rake and destroy fallen leaves where the fungus overwinters, prune to open the canopy so leaves dry quickly, plant resistant cultivars, and time protective fungicide to spring rain periods."
+ },
+ {
+  "id": "N003",
+  "class": "Apple___Apple_scab",
+  "kind": "lookalikes",
+  "title": "Apple apple scab: look-alikes",
+  "text": "Frogeye leaf spot from black rot has a sharper purple margin and tan centre."
+ },
+ {
+  "id": "N004",
+  "class": "Apple___Black_rot",
+  "kind": "symptoms",
+  "title": "Apple black rot: symptoms",
+  "text": "Frogeye leaf spots with a purple margin and tan centre; fruit develop firm brown to black rot with concentric rings. The fungus Botryosphaeria obtusa survives in cankers and mummified fruit."
+ },
+ {
+  "id": "N005",
+  "class": "Apple___Black_rot",
+  "kind": "management",
+  "title": "Apple black rot: management",
+  "text": "Remove mummified fruit, dead wood and cankers during dormant pruning, avoid wounding trees, and keep a protective fungicide schedule where the disease recurs."
+ },
+ {
+  "id": "N006",
+  "class": "Apple___Black_rot",
+  "kind": "lookalikes",
+  "title": "Apple black rot: look-alikes",
+  "text": "Apple scab spots look velvety and lack the tan frogeye centre."
+ },
+ {
+  "id": "N007",
+  "class": "Apple___Cedar_apple_rust",
+  "kind": "symptoms",
+  "title": "Apple cedar apple rust: symptoms",
+  "text": "Bright yellow-orange spots on the upper leaf surface, later with small tube-like structures underneath. The rust fungus needs both apple and eastern red cedar or juniper to complete its cycle."
+ },
+ {
+  "id": "N008",
+  "class": "Apple___Cedar_apple_rust",
+  "kind": "management",
+  "title": "Apple cedar apple rust: management",
+  "text": "Plant rust-resistant apple cultivars, remove nearby junipers or galls where practical, and protect new leaves with fungicide from pink bud until early summer."
+ },
+ {
+  "id": "N009",
+  "class": "Apple___Cedar_apple_rust",
+  "kind": "lookalikes",
+  "title": "Apple cedar apple rust: look-alikes",
+  "text": "Early apple scab is olive rather than orange."
+ },
+ {
+  "id": "N010",
+  "class": "Apple___healthy",
+  "kind": "healthy",
+  "title": "Healthy apple",
+  "text": "This apple leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ },
+ {
+  "id": "N011",
+  "class": "Blueberry___healthy",
+  "kind": "healthy",
+  "title": "Healthy blueberry",
+  "text": "This blueberry leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ },
+ {
+  "id": "N012",
+  "class": "Cherry_(including_sour)___Powdery_mildew",
+  "kind": "symptoms",
+  "title": "Cherry powdery mildew: symptoms",
+  "text": "White powdery growth on young leaves and shoots, with leaf curling and distortion. It spreads in warm days with humid nights and does not need free water."
+ },
+ {
+  "id": "N013",
+  "class": "Cherry_(including_sour)___Powdery_mildew",
+  "kind": "management",
+  "title": "Cherry powdery mildew: management",
+  "text": "Prune for airflow, remove root suckers, avoid heavy nitrogen that drives soft growth, and apply sulfur or another labelled fungicide early."
+ },
+ {
+  "id": "N014",
+  "class": "Cherry_(including_sour)___Powdery_mildew",
+  "kind": "lookalikes",
+  "title": "Cherry powdery mildew: look-alikes",
+  "text": "Spray residue wipes off without leaving distorted tissue."
+ },
+ {
+  "id": "N015",
+  "class": "Cherry_(including_sour)___healthy",
+  "kind": "healthy",
+  "title": "Healthy cherry",
+  "text": "This cherry leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ },
+ {
+  "id": "N016",
+  "class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+  "kind": "symptoms",
+  "title": "Maize gray leaf spot: symptoms",
+  "text": "Narrow rectangular gray to tan lesions that run parallel between leaf veins. The fungus survives on maize residue and builds up in warm humid weather with long leaf wetness."
+ },
+ {
+  "id": "N017",
+  "class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+  "kind": "management",
+  "title": "Maize gray leaf spot: management",
+  "text": "Choose tolerant hybrids, rotate away from maize, manage surface residue, and consider fungicide near tasselling when lesions are already climbing the plant."
+ },
+ {
+  "id": "N018",
+  "class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+  "kind": "lookalikes",
+  "title": "Maize gray leaf spot: look-alikes",
+  "text": "Northern leaf blight lesions are larger and cigar shaped rather than rectangular."
+ },
+ {
+  "id": "N019",
+  "class": "Corn_(maize)___Common_rust_",
+  "kind": "symptoms",
+  "title": "Maize common rust: symptoms",
+  "text": "Small cinnamon-brown powdery pustules scattered on both leaf surfaces that rub off on your fingers. Cool, moist weather favours it."
+ },
+ {
+  "id": "N020",
+  "class": "Corn_(maize)___Common_rust_",
+  "kind": "management",
+  "title": "Maize common rust: management",
+  "text": "Resistant hybrids are the main control; scout early, and use fungicide only when pustules build up on susceptible maize before grain fill."
+ },
+ {
+  "id": "N021",
+  "class": "Corn_(maize)___Common_rust_",
+  "kind": "lookalikes",
+  "title": "Maize common rust: look-alikes",
+  "text": "Southern rust pustules are more orange and mostly on the upper surface."
+ },
+ {
+  "id": "N022",
+  "class": "Corn_(maize)___Northern_Leaf_Blight",
+  "kind": "symptoms",
+  "title": "Maize northern leaf blight: symptoms",
+  "text": "Long cigar-shaped gray-green to tan lesions, often starting on lower leaves. The fungus Exserohilum turcicum overwinters in maize residue."
+ },
+ {
+  "id": "N023",
+  "class": "Corn_(maize)___Northern_Leaf_Blight",
+  "kind": "management",
+  "title": "Maize northern leaf blight: management",
+  "text": "Plant resistant hybrids, rotate crops, reduce infected residue, and apply fungicide around tasselling if disease threatens the upper leaves."
+ },
+ {
+  "id": "N024",
+  "class": "Corn_(maize)___Northern_Leaf_Blight",
+  "kind": "lookalikes",
+  "title": "Maize northern leaf blight: look-alikes",
+  "text": "Gray leaf spot lesions are narrower and bounded by veins."
+ },
+ {
+  "id": "N025",
+  "class": "Corn_(maize)___healthy",
+  "kind": "healthy",
+  "title": "Healthy maize",
+  "text": "This maize leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ },
+ {
+  "id": "N026",
+  "class": "Grape___Black_rot",
+  "kind": "symptoms",
+  "title": "Grape black rot: symptoms",
+  "text": "Tan circular leaf spots with a dark border and tiny black dots; berries turn brown then shrivel into hard black mummies."
+ },
+ {
+  "id": "N027",
+  "class": "Grape___Black_rot",
+  "kind": "management",
+  "title": "Grape black rot: management",
+  "text": "Remove mummies and infected canes, train vines for airflow, and protect from early shoot growth until berries are no longer susceptible."
+ },
+ {
+  "id": "N028",
+  "class": "Grape___Black_rot",
+  "kind": "lookalikes",
+  "title": "Grape black rot: look-alikes",
+  "text": "Sunscald does not form the black fruiting dots."
+ },
+ {
+  "id": "N029",
+  "class": "Grape___Esca_(Black_Measles)",
+  "kind": "symptoms",
+  "title": "Grape esca (black measles): symptoms",
+  "text": "Tiger-stripe pattern of yellow or red and dead tissue between veins, with dark spotting on berries. It is a trunk disease caused by several wood-infecting fungi."
+ },
+ {
+  "id": "N030",
+  "class": "Grape___Esca_(Black_Measles)",
+  "kind": "management",
+  "title": "Grape esca (black measles): management",
+  "text": "There is no curative spray. Mark affected vines, prune in dry weather, protect large pruning wounds, and remove or retrain badly affected trunks."
+ },
+ {
+  "id": "N031",
+  "class": "Grape___Esca_(Black_Measles)",
+  "kind": "lookalikes",
+  "title": "Grape esca (black measles): look-alikes",
+  "text": "Nutrient deficiency yellowing is more uniform and does not cause dead stripes."
+ },
+ {
+  "id": "N032",
+  "class": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+  "kind": "symptoms",
+  "title": "Grape isariopsis leaf blight: symptoms",
+  "text": "Irregular dark brown spots that merge into blighted patches, usually on older leaves late in the season."
+ },
+ {
+  "id": "N033",
+  "class": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+  "kind": "management",
+  "title": "Grape isariopsis leaf blight: management",
+  "text": "Clear fallen leaves, improve canopy airflow, and continue protective fungicide after harvest where defoliation is heavy."
+ },
+ {
+  "id": "N034",
+  "class": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+  "kind": "lookalikes",
+  "title": "Grape isariopsis leaf blight: look-alikes",
+  "text": "Black rot spots are rounder with a crisp dark border."
+ },
+ {
+  "id": "N035",
+  "class": "Grape___healthy",
+  "kind": "healthy",
+  "title": "Healthy grape",
+  "text": "This grape leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ },
+ {
+  "id": "N036",
+  "class": "Orange___Haunglongbing_(Citrus_greening)",
+  "kind": "symptoms",
+  "title": "Orange huanglongbing (citrus greening): symptoms",
+  "text": "Blotchy, asymmetric yellow mottling of leaves, yellow shoots, and small lopsided bitter fruit. It is a bacterial disease spread by the Asian citrus psyllid."
+ },
+ {
+  "id": "N037",
+  "class": "Orange___Haunglongbing_(Citrus_greening)",
+  "kind": "management",
+  "title": "Orange huanglongbing (citrus greening): management",
+  "text": "There is no cure. Report suspect trees to the plant health authority, control psyllids, remove confirmed infected trees, and plant only certified disease-free stock."
+ },
+ {
+  "id": "N038",
+  "class": "Orange___Haunglongbing_(Citrus_greening)",
+  "kind": "lookalikes",
+  "title": "Orange huanglongbing (citrus greening): look-alikes",
+  "text": "Zinc deficiency yellowing is symmetrical across the midrib, unlike blotchy greening mottle."
+ },
+ {
+  "id": "N039",
+  "class": "Peach___Bacterial_spot",
+  "kind": "symptoms",
+  "title": "Peach bacterial spot: symptoms",
+  "text": "Small angular water-soaked spots that turn purple-brown and fall out, leaving a shot-hole look; fruit become pitted and cracked."
+ },
+ {
+  "id": "N040",
+  "class": "Peach___Bacterial_spot",
+  "kind": "management",
+  "title": "Peach bacterial spot: management",
+  "text": "Plant resistant cultivars, avoid excess nitrogen and overhead irrigation, and use copper or other labelled bactericide preventively since cure is not possible."
+ },
+ {
+  "id": "N041",
+  "class": "Peach___Bacterial_spot",
+  "kind": "lookalikes",
+  "title": "Peach bacterial spot: look-alikes",
+  "text": "Fungal shot hole tends to make rounder spots with less angular edges."
+ },
+ {
+  "id": "N042",
+  "class": "Peach___healthy",
+  "kind": "healthy",
+  "title": "Healthy peach",
+  "text": "This peach leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ },
+ {
+  "id": "N043",
+  "class": "Pepper,_bell___Bacterial_spot",
+  "kind": "symptoms",
+  "title": "Bell pepper bacterial spot: symptoms",
+  "text": "Small water-soaked spots that become dark, angular and greasy, followed by yellowing and leaf drop. Xanthomonas bacteria travel on seed and splashing water."
+ },
+ {
+  "id": "N044",
+  "class": "Pepper,_bell___Bacterial_spot",
+  "kind": "management",
+  "title": "Bell pepper bacterial spot: management",
+  "text": "Use certified seed and resistant varieties, rotate out of pepper and tomato for two to three years, water at soil level, and avoid handling wet plants."
+ },
+ {
+  "id": "N045",
+  "class": "Pepper,_bell___Bacterial_spot",
+  "kind": "lookalikes",
+  "title": "Bell pepper bacterial spot: look-alikes",
+  "text": "Insect feeding damage lacks the water-soaked margin."
+ },
+ {
+  "id": "N046",
+  "class": "Pepper,_bell___healthy",
+  "kind": "healthy",
+  "title": "Healthy bell pepper",
+  "text": "This bell pepper leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ },
+ {
+  "id": "N047",
+  "class": "Potato___Early_blight",
+  "kind": "symptoms",
+  "title": "Potato early blight: symptoms",
+  "text": "Dark brown spots with concentric target-like rings, mostly on older leaves, often with a yellow halo. The fungus is Alternaria solani."
+ },
+ {
+  "id": "N048",
+  "class": "Potato___Early_blight",
+  "kind": "management",
+  "title": "Potato early blight: management",
+  "text": "Keep plants well fed and evenly watered, rotate crops, remove volunteer plants and debris, and apply protective fungicide once lower leaves show spots."
+ },
+ {
+  "id": "N049",
+  "class": "Potato___Early_blight",
+  "kind": "lookalikes",
+  "title": "Potato early blight: look-alikes",
+  "text": "Late blight lesions are water-soaked and lack concentric rings."
+ },
+ {
+  "id": "N050",
+  "class": "Potato___Late_blight",
+  "kind": "symptoms",
+  "title": "Potato late blight: symptoms",
+  "text": "Large irregular water-soaked dark lesions, often with white fuzzy growth underneath in humid weather. Phytophthora infestans can destroy a field within days in cool wet conditions."
+ },
+ {
+  "id": "N051",
+  "class": "Potato___Late_blight",
+  "kind": "management",
+  "title": "Potato late blight: management",
+  "text": "Act immediately: remove and bag infected plants, alert neighbouring growers, apply a labelled late-blight fungicide protectively, and destroy cull piles and volunteers."
+ },
+ {
+  "id": "N052",
+  "class": "Potato___Late_blight",
+  "kind": "lookalikes",
+  "title": "Potato late blight: look-alikes",
+  "text": "Early blight spots are smaller, dry and ringed."
+ },
+ {
+  "id": "N053",
+  "class": "Potato___healthy",
+  "kind": "healthy",
+  "title": "Healthy potato",
+  "text": "This potato leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ },
+ {
+  "id": "N054",
+  "class": "Raspberry___healthy",
+  "kind": "healthy",
+  "title": "Healthy raspberry",
+  "text": "This raspberry leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ },
+ {
+  "id": "N055",
+  "class": "Soybean___healthy",
+  "kind": "healthy",
+  "title": "Healthy soybean",
+  "text": "This soybean leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ },
+ {
+  "id": "N056",
+  "class": "Squash___Powdery_mildew",
+  "kind": "symptoms",
+  "title": "Squash powdery mildew: symptoms",
+  "text": "White talcum-like patches on both leaf surfaces that spread until leaves yellow and dry."
+ },
+ {
+  "id": "N057",
+  "class": "Squash___Powdery_mildew",
+  "kind": "management",
+  "title": "Squash powdery mildew: management",
+  "text": "Grow resistant varieties, give plants space and sun, and start sulfur, potassium bicarbonate or another labelled product at the first patches."
+ },
+ {
+  "id": "N058",
+  "class": "Squash___Powdery_mildew",
+  "kind": "lookalikes",
+  "title": "Squash powdery mildew: look-alikes",
+  "text": "Natural silver leaf mottling follows vein angles and does not wipe off."
+ },
+ {
+  "id": "N059",
+  "class": "Strawberry___Leaf_scorch",
+  "kind": "symptoms",
+  "title": "Strawberry leaf scorch: symptoms",
+  "text": "Many small irregular purple blotches that merge until the leaf looks scorched and dried at the edges."
+ },
+ {
+  "id": "N060",
+  "class": "Strawberry___Leaf_scorch",
+  "kind": "management",
+  "title": "Strawberry leaf scorch: management",
+  "text": "Remove old infected leaves after harvest, renew plantings, avoid overhead watering, and choose less susceptible cultivars."
+ },
+ {
+  "id": "N061",
+  "class": "Strawberry___Leaf_scorch",
+  "kind": "lookalikes",
+  "title": "Strawberry leaf scorch: look-alikes",
+  "text": "Common leaf spot has a distinct pale centre in each spot."
+ },
+ {
+  "id": "N062",
+  "class": "Strawberry___healthy",
+  "kind": "healthy",
+  "title": "Healthy strawberry",
+  "text": "This strawberry leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ },
+ {
+  "id": "N063",
+  "class": "Tomato___Bacterial_spot",
+  "kind": "symptoms",
+  "title": "Tomato bacterial spot: symptoms",
+  "text": "Small dark greasy spots with yellow halos on leaves and raised scabby spots on fruit."
+ },
+ {
+  "id": "N064",
+  "class": "Tomato___Bacterial_spot",
+  "kind": "management",
+  "title": "Tomato bacterial spot: management",
+  "text": "Start with clean seed and transplants, rotate crops, avoid overhead irrigation and working wet plants, and use copper preventively."
+ },
+ {
+  "id": "N065",
+  "class": "Tomato___Bacterial_spot",
+  "kind": "lookalikes",
+  "title": "Tomato bacterial spot: look-alikes",
+  "text": "Septoria spots have pale centres with black specks."
+ },
+ {
+  "id": "N066",
+  "class": "Tomato___Early_blight",
+  "kind": "symptoms",
+  "title": "Tomato early blight: symptoms",
+  "text": "Brown spots with concentric rings and yellow halos starting on the lowest leaves."
+ },
+ {
+  "id": "N067",
+  "class": "Tomato___Early_blight",
+  "kind": "management",
+  "title": "Tomato early blight: management",
+  "text": "Mulch to stop soil splash, prune lower leaves, rotate crops, and apply protective fungicide when spots first appear."
+ },
+ {
+  "id": "N068",
+  "class": "Tomato___Early_blight",
+  "kind": "lookalikes",
+  "title": "Tomato early blight: look-alikes",
+  "text": "Target spot lesions can look similar but appear higher in the canopy."
+ },
+ {
+  "id": "N069",
+  "class": "Tomato___Late_blight",
+  "kind": "symptoms",
+  "title": "Tomato late blight: symptoms",
+  "text": "Greasy gray-green water-soaked patches that turn brown, with white growth underneath; fruit get firm brown blotches. Caused by Phytophthora infestans."
+ },
+ {
+  "id": "N070",
+  "class": "Tomato___Late_blight",
+  "kind": "management",
+  "title": "Tomato late blight: management",
+  "text": "Remove and bag affected plants at once, warn neighbours, protect healthy plants with a labelled fungicide, and never compost infected material."
+ },
+ {
+  "id": "N071",
+  "class": "Tomato___Late_blight",
+  "kind": "lookalikes",
+  "title": "Tomato late blight: look-alikes",
+  "text": "Early blight is dry and ringed rather than water-soaked."
+ },
+ {
+  "id": "N072",
+  "class": "Tomato___Leaf_Mold",
+  "kind": "symptoms",
+  "title": "Tomato leaf mold: symptoms",
+  "text": "Pale yellow patches on the upper surface with olive-gray velvety mould underneath, mainly in greenhouses with high humidity."
+ },
+ {
+  "id": "N073",
+  "class": "Tomato___Leaf_Mold",
+  "kind": "management",
+  "title": "Tomato leaf mold: management",
+  "text": "Lower humidity with ventilation and wider spacing, water early at soil level, remove affected leaves, and use resistant varieties."
+ },
+ {
+  "id": "N074",
+  "class": "Tomato___Leaf_Mold",
+  "kind": "lookalikes",
+  "title": "Tomato leaf mold: look-alikes",
+  "text": "Powdery mildew growth is white, not olive."
+ },
+ {
+  "id": "N075",
+  "class": "Tomato___Septoria_leaf_spot",
+  "kind": "symptoms",
+  "title": "Tomato Septoria leaf spot: symptoms",
+  "text": "Many small circular spots with gray centres, dark borders and tiny black specks, beginning on lower leaves."
+ },
+ {
+  "id": "N076",
+  "class": "Tomato___Septoria_leaf_spot",
+  "kind": "management",
+  "title": "Tomato Septoria leaf spot: management",
+  "text": "Remove infected lower leaves, mulch, avoid wetting foliage, rotate for at least a year, and apply protective fungicide in wet spells."
+ },
+ {
+  "id": "N077",
+  "class": "Tomato___Septoria_leaf_spot",
+  "kind": "lookalikes",
+  "title": "Tomato Septoria leaf spot: look-alikes",
+  "text": "Bacterial spot lesions are darker and greasy without black specks."
+ },
+ {
+  "id": "N078",
+  "class": "Tomato___Spider_mites Two-spotted_spider_mite",
+  "kind": "symptoms",
+  "title": "Tomato two-spotted spider mite damage: symptoms",
+  "text": "Fine pale stippling, bronzing and webbing on leaf undersides, worst in hot dry weather. This is a pest, not a disease."
+ },
+ {
+  "id": "N079",
+  "class": "Tomato___Spider_mites Two-spotted_spider_mite",
+  "kind": "management",
+  "title": "Tomato two-spotted spider mite damage: management",
+  "text": "Check undersides with a hand lens, rinse plants with water, protect predatory mites by avoiding broad-spectrum insecticides, and use insecticidal soap or a miticide if needed."
+ },
+ {
+  "id": "N080",
+  "class": "Tomato___Spider_mites Two-spotted_spider_mite",
+  "kind": "lookalikes",
+  "title": "Tomato two-spotted spider mite damage: look-alikes",
+  "text": "Nutrient problems cause even yellowing without stippling or webbing."
+ },
+ {
+  "id": "N081",
+  "class": "Tomato___Target_Spot",
+  "kind": "symptoms",
+  "title": "Tomato target spot: symptoms",
+  "text": "Brown lesions with faint concentric rings on leaves, stems and fruit, caused by Corynespora cassiicola in warm humid weather."
+ },
+ {
+  "id": "N082",
+  "class": "Tomato___Target_Spot",
+  "kind": "management",
+  "title": "Tomato target spot: management",
+  "text": "Improve airflow, remove old leaves and debris, rotate away from hosts, and apply a labelled fungicide."
+ },
+ {
+  "id": "N083",
+  "class": "Tomato___Target_Spot",
+  "kind": "lookalikes",
+  "title": "Tomato target spot: look-alikes",
+  "text": "Early blight starts lower on the plant and has a stronger yellow halo."
+ },
+ {
+  "id": "N084",
+  "class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+  "kind": "symptoms",
+  "title": "Tomato tomato yellow leaf curl virus: symptoms",
+  "text": "Upward cupped small leaves with yellow edges, stunted bushy growth and flower drop. Whiteflies spread the virus."
+ },
+ {
+  "id": "N085",
+  "class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+  "kind": "management",
+  "title": "Tomato tomato yellow leaf curl virus: management",
+  "text": "There is no cure. Pull infected plants, control whiteflies with screens and reflective mulch, remove weed hosts, and plant resistant varieties."
+ },
+ {
+  "id": "N086",
+  "class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+  "kind": "lookalikes",
+  "title": "Tomato tomato yellow leaf curl virus: look-alikes",
+  "text": "Herbicide injury twists leaves but is not tied to whiteflies."
+ },
+ {
+  "id": "N087",
+  "class": "Tomato___Tomato_mosaic_virus",
+  "kind": "symptoms",
+  "title": "Tomato tomato mosaic virus: symptoms",
+  "text": "Light and dark green mottling, narrow distorted leaves and uneven fruit ripening. It spreads by touch, tools and seed."
+ },
+ {
+  "id": "N088",
+  "class": "Tomato___Tomato_mosaic_virus",
+  "kind": "management",
+  "title": "Tomato tomato mosaic virus: management",
+  "text": "There is no cure. Remove infected plants, wash hands and disinfect tools, avoid tobacco contact, and use resistant varieties and certified seed."
+ },
+ {
+  "id": "N089",
+  "class": "Tomato___Tomato_mosaic_virus",
+  "kind": "lookalikes",
+  "title": "Tomato tomato mosaic virus: look-alikes",
+  "text": "Aphid-borne viruses can mimic mosaic; a lab test separates them."
+ },
+ {
+  "id": "N090",
+  "class": "Tomato___healthy",
+  "kind": "healthy",
+  "title": "Healthy tomato",
+  "text": "This tomato leaf shows no sign of the diseases the model knows. Keep scouting weekly, water at soil level, and recheck if spots, mottling or curling appear."
+ }
+]
