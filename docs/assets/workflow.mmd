@@ -1,0 +1,24 @@
+sequenceDiagram
+  actor U as Grower
+  participant W as Web app
+  participant M as ONNX model
+  participant S as Explain service
+  participant L as LLM provider
+  U->>W: photo
+  W->>M: 224x224 tensor
+  M-->>W: logits, 7x7 Grad-CAM
+  alt rejected or below cutoff
+    W-->>U: reason, no advice
+  else confident
+    W-->>U: diagnosis and heatmap
+    U->>W: Get advice
+    W->>S: class, confidence, question
+    S->>S: retrieve 3 notes
+    S->>L: Explainer (JSON)
+    L-->>S: claims with note IDs
+    S->>L: Critic
+    L-->>S: unsupported indexes
+    S->>S: citation check
+    S-->>W: surviving claims (or notes verbatim)
+    W-->>U: cited advice
+  end
