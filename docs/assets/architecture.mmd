@@ -1,0 +1,16 @@
+flowchart LR
+  P[Leaf photo] --> C{Where can the model run?}
+  C -->|local| PY[FastAPI + ONNX Runtime]
+  C -->|Vercel| WEB[Browser + onnxruntime-web]
+  PY --> M[(leafnet.onnx<br/>logits + Grad-CAM)]
+  WEB --> M
+  M --> G{Quality checks and<br/>confidence cutoff}
+  G -->|fail| STOP[No advice]
+  G -->|pass| API["/api/explain"]
+  API --> R[BM25 + LSA retrieval<br/>filtered to predicted class]
+  R --> E[Explainer LLM]
+  E --> K[Critic LLM]
+  K --> V[Citation check in code]
+  V --> UI[Cited advice]
+  PY -.history.-> DB[(SQLite WAL)]
+  WEB -.history.-> IDB[(IndexedDB)]
