@@ -1,0 +1,14 @@
+# Every tunable number. Values marked "measured" are written by pipelines/05_evaluate/evaluate.py
+model:
+  temperature: 0.64       # measured: minimises validation NLL
+decision:
+  abstain_below: 0.71     # measured: lowest cutoff with >=99% validation accuracy, floor 0.70 fixed in advance
+quality:
+  min_brightness: 59      # measured: below the 0.5th percentile of validation photos
+  max_brightness: 203     # measured: above the 99.5th percentile
+  min_sharpness: 40       # measured: 0.5th percentile
+  min_leaf_fraction: 0.12 # measured: 0.5th percentile
+retrieval:
+  lsa_dim: 64             # choice; compared with BM25 in eval/results/retrieval.json
+grounding:
+  min_overlap: 0.5        # choice, NOT tuned: share of a claim's words that must appear in its cited notes
