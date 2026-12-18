@@ -1,0 +1,44 @@
+[
+ {
+  "file": "/samples/0.jpg",
+  "class_name": "Apple___Cedar_apple_rust",
+  "source": "pv/raw/color/Apple___Cedar_apple_rust/fc477749-2fe6-48a5-9393-5eedeb7cedc3___FREC_C.Rust 3826.JPG",
+  "title": "Apple cedar apple rust (lab)"
+ },
+ {
+  "file": "/samples/1.jpg",
+  "class_name": "Tomato___Late_blight",
+  "source": "pv/raw/color/Tomato___Late_blight/aa32ce1a-27a6-4371-b119-ff5ea6e34a3d___GHLB_PS Leaf 24 Day 9.jpg",
+  "title": "Tomato late blight (lab)"
+ },
+ {
+  "file": "/samples/2.jpg",
+  "class_name": "Corn_(maize)___Common_rust_",
+  "source": "pv/raw/color/Corn_(maize)___Common_rust_/RS_Rust 1880.JPG",
+  "title": "Corn common rust (lab)"
+ },
+ {
+  "file": "/samples/3.jpg",
+  "class_name": "Grape___Black_rot",
+  "source": "pv/raw/color/Grape___Black_rot/c50760d3-032a-43f9-b2f6-ac6825fdb03f___FAM_B.Rot 0729.JPG",
+  "title": "Grape black rot (lab)"
+ },
+ {
+  "file": "/samples/4.jpg",
+  "class_name": "Potato___healthy",
+  "source": "pv/raw/color/Potato___healthy/5e19b1f4-fd65-4c4d-bcd2-18c8c519eddb___RS_HL 1965.JPG",
+  "title": "Potato healthy (lab)"
+ },
+ {
+  "file": "/samples/5.jpg",
+  "class_name": "Tomato___Septoria_leaf_spot",
+  "source": "pd/train/Tomato Septoria leaf spot/128110613-56a6d3633df78cf7729070ad.jpg",
+  "title": "Tomato septoria leaf spot (field)"
+ },
+ {
+  "file": "/samples/6.jpg",
+  "class_name": "Apple___Apple_scab",
+  "source": "pd/train/Apple Scab Leaf/01Apple-scab-2-Venturia-inaequalis.ashx?w=600&h=408&bc=ffffff.jpg",
+  "title": "Apple apple scab (field)"
+ }
+]
