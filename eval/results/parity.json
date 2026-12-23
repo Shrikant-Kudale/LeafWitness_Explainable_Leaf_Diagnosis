@@ -1,0 +1,5 @@
+{
+  "onnx_vs_torch_logits_max_abs": 3.6954879760742188e-06,
+  "closed_form_vs_autograd_cam_max_rel": 3.1113552267925115e-06,
+  "onnx_bytes": 17002725
+}
