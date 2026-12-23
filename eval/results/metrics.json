@@ -1,0 +1,868 @@
+{
+  "temperature": 0.64,
+  "tau": 0.71,
+  "quality_limits": {
+    "min_brightness": 59,
+    "max_brightness": 203,
+    "min_sharpness": 40,
+    "min_leaf_fraction": 0.12
+  },
+  "sets": {
+    "test": {
+      "ladder": {
+        "majority_class": {
+          "accuracy": 0.028232636928289104,
+          "ci95": [
+            0.01616080156402737,
+            0.0420925578926846
+          ],
+          "macro_f1": 0.0014451284719211538,
+          "n": 3542
+        },
+        "colour_histogram_lr": {
+          "accuracy": 0.5982495765104461,
+          "ci95": [
+            0.5741974754253681,
+            0.6237138923150707
+          ],
+          "macro_f1": 0.5796907692913011,
+          "n": 3542
+        },
+        "frozen_backbone_lr": {
+          "accuracy": 0.9652738565782044,
+          "ci95": [
+            0.9573927551436731,
+            0.9727747969914075
+          ],
+          "macro_f1": 0.9665920976431659,
+          "n": 3542
+        },
+        "fine_tuned": {
+          "accuracy": 0.9830604178430266,
+          "ci95": [
+            0.9771662104888318,
+            0.9879722121038664
+          ],
+          "macro_f1": 0.9836015309626545,
+          "n": 3542
+        }
+      },
+      "ece": 0.004124551658102626,
+      "ece_uncalibrated": 0.060556660830671634,
+      "reliability": [
+        [
+          0.24020755290985107,
+          0.0,
+          1
+        ],
+        [
+          0.38302621245384216,
+          0.25,
+          4
+        ],
+        [
+          0.45330479741096497,
+          0.8333333333333334,
+          12
+        ],
+        [
+          0.5536532998085022,
+          0.5416666666666666,
+          24
+        ],
+        [
+          0.6590333580970764,
+          0.5416666666666666,
+          24
+        ],
+        [
+          0.755511999130249,
+          0.68,
+          25
+        ],
+        [
+          0.8553609848022461,
+          0.7954545454545454,
+          44
+        ],
+        [
+          0.9951149225234985,
+          0.9955985915492958,
+          3408
+        ]
+      ],
+      "rejected_by_quality_gate": 0.017221908526256352,
+      "gate": {
+        "coverage": 0.96386222473179,
+        "accuracy_when_answered": 0.9912126537785588
+      },
+      "selective_curve": [
+        {
+          "tau": 0.0,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.9830604178430266
+        },
+        {
+          "tau": 0.03,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.9830604178430266
+        },
+        {
+          "tau": 0.06,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.9830604178430266
+        },
+        {
+          "tau": 0.09,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.9830604178430266
+        },
+        {
+          "tau": 0.12,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.9830604178430266
+        },
+        {
+          "tau": 0.15,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.9830604178430266
+        },
+        {
+          "tau": 0.18,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.9830604178430266
+        },
+        {
+          "tau": 0.21,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.9830604178430266
+        },
+        {
+          "tau": 0.24,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.9830604178430266
+        },
+        {
+          "tau": 0.27,
+          "coverage": 0.9997176736307171,
+          "accuracy_when_answered": 0.9833380401016661
+        },
+        {
+          "tau": 0.3,
+          "coverage": 0.9997176736307171,
+          "accuracy_when_answered": 0.9833380401016661
+        },
+        {
+          "tau": 0.33,
+          "coverage": 0.9997176736307171,
+          "accuracy_when_answered": 0.9833380401016661
+        },
+        {
+          "tau": 0.36,
+          "coverage": 0.9997176736307171,
+          "accuracy_when_answered": 0.9833380401016661
+        },
+        {
+          "tau": 0.39,
+          "coverage": 0.9991530208921513,
+          "accuracy_when_answered": 0.9836111896015823
+        },
+        {
+          "tau": 0.42,
+          "coverage": 0.9983060417843026,
+          "accuracy_when_answered": 0.9841628959276018
+        },
+        {
+          "tau": 0.45,
+          "coverage": 0.9968944099378882,
+          "accuracy_when_answered": 0.9844236760124611
+        },
+        {
+          "tau": 0.48,
+          "coverage": 0.9957651044607566,
+          "accuracy_when_answered": 0.9846895378508648
+        },
+        {
+          "tau": 0.51,
+          "coverage": 0.9946357989836251,
+          "accuracy_when_answered": 0.9849560034061879
+        },
+        {
+          "tau": 0.54,
+          "coverage": 0.9929418407679277,
+          "accuracy_when_answered": 0.9860676713107762
+        },
+        {
+          "tau": 0.57,
+          "coverage": 0.9906832298136646,
+          "accuracy_when_answered": 0.9863208891422057
+        },
+        {
+          "tau": 0.6,
+          "coverage": 0.9884246188594015,
+          "accuracy_when_answered": 0.9877177949157384
+        },
+        {
+          "tau": 0.63,
+          "coverage": 0.9867306606437041,
+          "accuracy_when_answered": 0.9879828326180258
+        },
+        {
+          "tau": 0.66,
+          "coverage": 0.9858836815358555,
+          "accuracy_when_answered": 0.9885452462772051
+        },
+        {
+          "tau": 0.69,
+          "coverage": 0.9827780914737436,
+          "accuracy_when_answered": 0.9899454179833381
+        },
+        {
+          "tau": 0.72,
+          "coverage": 0.9805194805194806,
+          "accuracy_when_answered": 0.991073999424129
+        },
+        {
+          "tau": 0.75,
+          "coverage": 0.9779785431959345,
+          "accuracy_when_answered": 0.9919168591224018
+        },
+        {
+          "tau": 0.78,
+          "coverage": 0.9762845849802372,
+          "accuracy_when_answered": 0.9924812030075187
+        },
+        {
+          "tau": 0.81,
+          "coverage": 0.9734613212874083,
+          "accuracy_when_answered": 0.9933294663573086
+        },
+        {
+          "tau": 0.84,
+          "coverage": 0.9703557312252964,
+          "accuracy_when_answered": 0.9938900203665988
+        },
+        {
+          "tau": 0.87,
+          "coverage": 0.9672501411631846,
+          "accuracy_when_answered": 0.9947460595446584
+        },
+        {
+          "tau": 0.9,
+          "coverage": 0.9621682665160926,
+          "accuracy_when_answered": 0.9955985915492958
+        },
+        {
+          "tau": 0.93,
+          "coverage": 0.953416149068323,
+          "accuracy_when_answered": 0.996742671009772
+        },
+        {
+          "tau": 0.96,
+          "coverage": 0.9370412196499153,
+          "accuracy_when_answered": 0.9978909310033143
+        },
+        {
+          "tau": 0.99,
+          "coverage": 0.8687182382834556,
+          "accuracy_when_answered": 0.9993500162495937
+        }
+      ],
+      "per_class": {
+        "Apple___Apple_scab": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Apple___Black_rot": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Apple___Cedar_apple_rust": {
+          "n": 40,
+          "recall": 1.0
+        },
+        "Apple___healthy": {
+          "n": 100,
+          "recall": 0.94
+        },
+        "Blueberry___healthy": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Cherry_(including_sour)___Powdery_mildew": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Cherry_(including_sour)___healthy": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+          "n": 92,
+          "recall": 0.9347826086956522
+        },
+        "Corn_(maize)___Common_rust_": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Corn_(maize)___Northern_Leaf_Blight": {
+          "n": 100,
+          "recall": 0.98
+        },
+        "Corn_(maize)___healthy": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Grape___Black_rot": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Grape___Esca_(Black_Measles)": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Grape___healthy": {
+          "n": 77,
+          "recall": 1.0
+        },
+        "Orange___Haunglongbing_(Citrus_greening)": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Peach___Bacterial_spot": {
+          "n": 100,
+          "recall": 0.99
+        },
+        "Peach___healthy": {
+          "n": 92,
+          "recall": 1.0
+        },
+        "Pepper,_bell___Bacterial_spot": {
+          "n": 100,
+          "recall": 0.97
+        },
+        "Pepper,_bell___healthy": {
+          "n": 100,
+          "recall": 0.99
+        },
+        "Potato___Early_blight": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Potato___Late_blight": {
+          "n": 100,
+          "recall": 0.94
+        },
+        "Potato___healthy": {
+          "n": 20,
+          "recall": 1.0
+        },
+        "Raspberry___healthy": {
+          "n": 77,
+          "recall": 1.0
+        },
+        "Soybean___healthy": {
+          "n": 100,
+          "recall": 0.96
+        },
+        "Squash___Powdery_mildew": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Strawberry___Leaf_scorch": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Strawberry___healthy": {
+          "n": 94,
+          "recall": 1.0
+        },
+        "Tomato___Bacterial_spot": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "Tomato___Early_blight": {
+          "n": 100,
+          "recall": 0.95
+        },
+        "Tomato___Late_blight": {
+          "n": 100,
+          "recall": 0.97
+        },
+        "Tomato___Leaf_Mold": {
+          "n": 100,
+          "recall": 0.96
+        },
+        "Tomato___Septoria_leaf_spot": {
+          "n": 100,
+          "recall": 0.98
+        },
+        "Tomato___Spider_mites Two-spotted_spider_mite": {
+          "n": 100,
+          "recall": 0.99
+        },
+        "Tomato___Target_Spot": {
+          "n": 100,
+          "recall": 0.92
+        },
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+          "n": 100,
+          "recall": 0.92
+        },
+        "Tomato___Tomato_mosaic_virus": {
+          "n": 50,
+          "recall": 1.0
+        },
+        "Tomato___healthy": {
+          "n": 100,
+          "recall": 1.0
+        }
+      }
+    },
+    "field": {
+      "ladder": {
+        "majority_class": {
+          "accuracy": 0.03610248447204969,
+          "ci95": [
+            0.028793774319066146,
+            0.04344453064391001
+          ],
+          "macro_f1": 0.0025810748928021317,
+          "n": 2576
+        },
+        "colour_histogram_lr": {
+          "accuracy": 0.029891304347826088,
+          "ci95": [
+            0.0236985236985237,
+            0.0365335847982307
+          ],
+          "macro_f1": 0.02488085371676895,
+          "n": 2576
+        },
+        "frozen_backbone_lr": {
+          "accuracy": 0.16576086956521738,
+          "ci95": [
+            0.15241057542768274,
+            0.180195924894954
+          ],
+          "macro_f1": 0.15526743299897225,
+          "n": 2576
+        },
+        "fine_tuned": {
+          "accuracy": 0.22321428571428573,
+          "ci95": [
+            0.20729245090658133,
+            0.24029699016865128
+          ],
+          "macro_f1": 0.21472607687325618,
+          "n": 2576
+        }
+      },
+      "ece": 0.4226906820090476,
+      "ece_uncalibrated": 0.22151503871883385,
+      "reliability": [
+        [
+          0.17027947306632996,
+          0.04878048780487805,
+          41
+        ],
+        [
+          0.257436066865921,
+          0.09259259259259259,
+          216
+        ],
+        [
+          0.3505702614784241,
+          0.13114754098360656,
+          305
+        ],
+        [
+          0.44871097803115845,
+          0.14186851211072665,
+          289
+        ],
+        [
+          0.5502473711967468,
+          0.1694915254237288,
+          295
+        ],
+        [
+          0.6497709155082703,
+          0.16791044776119404,
+          268
+        ],
+        [
+          0.7485941648483276,
+          0.2074074074074074,
+          270
+        ],
+        [
+          0.8508617281913757,
+          0.23389830508474577,
+          295
+        ],
+        [
+          0.9632762670516968,
+          0.4221105527638191,
+          597
+        ]
+      ],
+      "rejected_by_quality_gate": 0.08385093167701864,
+      "gate": {
+        "coverage": 0.40877329192546585,
+        "accuracy_when_answered": 0.32288698955365625
+      },
+      "selective_curve": [
+        {
+          "tau": 0.0,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.22321428571428573
+        },
+        {
+          "tau": 0.03,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.22321428571428573
+        },
+        {
+          "tau": 0.06,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.22321428571428573
+        },
+        {
+          "tau": 0.09,
+          "coverage": 1.0,
+          "accuracy_when_answered": 0.22321428571428573
+        },
+        {
+          "tau": 0.12,
+          "coverage": 0.9992236024844721,
+          "accuracy_when_answered": 0.2233877233877234
+        },
+        {
+          "tau": 0.15,
+          "coverage": 0.9968944099378882,
+          "accuracy_when_answered": 0.22390965732087229
+        },
+        {
+          "tau": 0.18,
+          "coverage": 0.9910714285714286,
+          "accuracy_when_answered": 0.22483352918135527
+        },
+        {
+          "tau": 0.21,
+          "coverage": 0.9805900621118012,
+          "accuracy_when_answered": 0.22644497228820268
+        },
+        {
+          "tau": 0.24,
+          "coverage": 0.9604037267080745,
+          "accuracy_when_answered": 0.23120452708164915
+        },
+        {
+          "tau": 0.27,
+          "coverage": 0.9305124223602484,
+          "accuracy_when_answered": 0.23404255319148937
+        },
+        {
+          "tau": 0.3,
+          "coverage": 0.9002329192546584,
+          "accuracy_when_answered": 0.23846485554118155
+        },
+        {
+          "tau": 0.33,
+          "coverage": 0.8672360248447205,
+          "accuracy_when_answered": 0.2421665174574754
+        },
+        {
+          "tau": 0.36,
+          "coverage": 0.8288043478260869,
+          "accuracy_when_answered": 0.2468384074941452
+        },
+        {
+          "tau": 0.39,
+          "coverage": 0.7946428571428571,
+          "accuracy_when_answered": 0.25061064973131414
+        },
+        {
+          "tau": 0.42,
+          "coverage": 0.7569875776397516,
+          "accuracy_when_answered": 0.2594871794871795
+        },
+        {
+          "tau": 0.45,
+          "coverage": 0.7243788819875776,
+          "accuracy_when_answered": 0.26366559485530544
+        },
+        {
+          "tau": 0.48,
+          "coverage": 0.6925465838509317,
+          "accuracy_when_answered": 0.26849775784753366
+        },
+        {
+          "tau": 0.51,
+          "coverage": 0.657608695652174,
+          "accuracy_when_answered": 0.27508854781582054
+        },
+        {
+          "tau": 0.54,
+          "coverage": 0.6261645962732919,
+          "accuracy_when_answered": 0.28084314941103533
+        },
+        {
+          "tau": 0.57,
+          "coverage": 0.5896739130434783,
+          "accuracy_when_answered": 0.28900592495062544
+        },
+        {
+          "tau": 0.6,
+          "coverage": 0.5551242236024845,
+          "accuracy_when_answered": 0.2951048951048951
+        },
+        {
+          "tau": 0.63,
+          "coverage": 0.5209627329192547,
+          "accuracy_when_answered": 0.2995529061102832
+        },
+        {
+          "tau": 0.66,
+          "coverage": 0.4934006211180124,
+          "accuracy_when_answered": 0.3076317859952793
+        },
+        {
+          "tau": 0.69,
+          "coverage": 0.46467391304347827,
+          "accuracy_when_answered": 0.3191311612364244
+        },
+        {
+          "tau": 0.72,
+          "coverage": 0.42701863354037267,
+          "accuracy_when_answered": 0.3336363636363636
+        },
+        {
+          "tau": 0.75,
+          "coverage": 0.3986801242236025,
+          "accuracy_when_answered": 0.34371957156767285
+        },
+        {
+          "tau": 0.78,
+          "coverage": 0.36645962732919257,
+          "accuracy_when_answered": 0.3495762711864407
+        },
+        {
+          "tau": 0.81,
+          "coverage": 0.33656832298136646,
+          "accuracy_when_answered": 0.3644752018454441
+        },
+        {
+          "tau": 0.84,
+          "coverage": 0.2996894409937888,
+          "accuracy_when_answered": 0.38082901554404147
+        },
+        {
+          "tau": 0.87,
+          "coverage": 0.2701863354037267,
+          "accuracy_when_answered": 0.40086206896551724
+        },
+        {
+          "tau": 0.9,
+          "coverage": 0.23175465838509315,
+          "accuracy_when_answered": 0.4221105527638191
+        },
+        {
+          "tau": 0.93,
+          "coverage": 0.1875,
+          "accuracy_when_answered": 0.4409937888198758
+        },
+        {
+          "tau": 0.96,
+          "coverage": 0.13819875776397517,
+          "accuracy_when_answered": 0.4606741573033708
+        },
+        {
+          "tau": 0.99,
+          "coverage": 0.05434782608695652,
+          "accuracy_when_answered": 0.5357142857142857
+        }
+      ],
+      "per_class": {
+        "Apple___Apple_scab": {
+          "n": 93,
+          "recall": 0.3118279569892473
+        },
+        "Apple___Cedar_apple_rust": {
+          "n": 89,
+          "recall": 0.0898876404494382
+        },
+        "Apple___healthy": {
+          "n": 91,
+          "recall": 0.10989010989010989
+        },
+        "Blueberry___healthy": {
+          "n": 117,
+          "recall": 0.13675213675213677
+        },
+        "Cherry_(including_sour)___healthy": {
+          "n": 57,
+          "recall": 0.12280701754385964
+        },
+        "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+          "n": 68,
+          "recall": 0.7352941176470589
+        },
+        "Corn_(maize)___Common_rust_": {
+          "n": 116,
+          "recall": 0.07758620689655173
+        },
+        "Corn_(maize)___Northern_Leaf_Blight": {
+          "n": 192,
+          "recall": 0.21875
+        },
+        "Grape___Black_rot": {
+          "n": 64,
+          "recall": 0.328125
+        },
+        "Grape___healthy": {
+          "n": 69,
+          "recall": 0.5362318840579711
+        },
+        "Peach___healthy": {
+          "n": 112,
+          "recall": 0.03571428571428571
+        },
+        "Pepper,_bell___Bacterial_spot": {
+          "n": 71,
+          "recall": 0.15492957746478872
+        },
+        "Pepper,_bell___healthy": {
+          "n": 61,
+          "recall": 0.11475409836065574
+        },
+        "Potato___Early_blight": {
+          "n": 117,
+          "recall": 0.1452991452991453
+        },
+        "Potato___Late_blight": {
+          "n": 105,
+          "recall": 0.22857142857142856
+        },
+        "Raspberry___healthy": {
+          "n": 119,
+          "recall": 0.226890756302521
+        },
+        "Soybean___healthy": {
+          "n": 65,
+          "recall": 0.0
+        },
+        "Squash___Powdery_mildew": {
+          "n": 130,
+          "recall": 0.5461538461538461
+        },
+        "Strawberry___healthy": {
+          "n": 96,
+          "recall": 0.08333333333333333
+        },
+        "Tomato___Bacterial_spot": {
+          "n": 110,
+          "recall": 0.0
+        },
+        "Tomato___Early_blight": {
+          "n": 88,
+          "recall": 0.4659090909090909
+        },
+        "Tomato___Late_blight": {
+          "n": 111,
+          "recall": 0.5315315315315315
+        },
+        "Tomato___Leaf_Mold": {
+          "n": 91,
+          "recall": 0.16483516483516483
+        },
+        "Tomato___Septoria_leaf_spot": {
+          "n": 151,
+          "recall": 0.26490066225165565
+        },
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+          "n": 76,
+          "recall": 0.15789473684210525
+        },
+        "Tomato___Tomato_mosaic_virus": {
+          "n": 54,
+          "recall": 0.0
+        },
+        "Tomato___healthy": {
+          "n": 63,
+          "recall": 0.15873015873015872
+        }
+      }
+    }
+  },
+  "faithfulness": {
+    "n": 500,
+    "masked_share": 0.20408163265306123,
+    "mean_drop_highlighted": 0.16185885667800903,
+    "mean_drop_random": 0.01464249286800623,
+    "difference_ci95": [
+      0.12328954041004181,
+      0.17145293951034546
+    ]
+  },
+  "faults": {
+    "clean": {
+      "accuracy": 0.988,
+      "rejected": 0.016,
+      "coverage": 0.97,
+      "accuracy_when_answered": 0.9938144329896907
+    },
+    "blur r=2": {
+      "accuracy": 0.956,
+      "rejected": 1.0,
+      "coverage": 0.0,
+      "accuracy_when_answered": null
+    },
+    "blur r=5": {
+      "accuracy": 0.332,
+      "rejected": 1.0,
+      "coverage": 0.0,
+      "accuracy_when_answered": null
+    },
+    "brightness x0.4": {
+      "accuracy": 0.982,
+      "rejected": 0.934,
+      "coverage": 0.066,
+      "accuracy_when_answered": 1.0
+    },
+    "brightness x1.6": {
+      "accuracy": 0.986,
+      "rejected": 0.254,
+      "coverage": 0.716,
+      "accuracy_when_answered": 0.994413407821229
+    },
+    "jpeg q=10": {
+      "accuracy": 0.9,
+      "rejected": 0.008,
+      "coverage": 0.834,
+      "accuracy_when_answered": 0.9568345323741008
+    }
+  },
+  "latency_ms": {
+    "preprocess": {
+      "p50": 4.3661785000495,
+      "p95": 5.47097415017106
+    },
+    "inference": {
+      "p50": 4.734378999955879,
+      "p95": 6.136184400065758
+    }
+  },
+  "environment": {
+    "measured": "2026-12-13",
+    "cpu_threads": 2,
+    "python": "3.13.18",
+    "onnxruntime": "1.29.0",
+    "input": "256x256 JPEG"
+  }
+}
